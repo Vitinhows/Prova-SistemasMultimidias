@@ -3,6 +3,7 @@ Compilação e execução
 Compilar 
 
 gcc tx.c -o tx $(pkg-config --cflags --libs gstreamer-1.0)
+
 gcc rx.c -o rx $(pkg-config --cflags --libs gstreamer-1.0)
 
 Executar
